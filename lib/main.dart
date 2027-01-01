@@ -1,5 +1,6 @@
-import 'package:flutter/material.dart';
-import 'package:projectmanager_desktopapp/pages/create_project.dart';
+import 'package:material_ui/material_ui.dart';
+// import 'package:projectmanager_desktopapp/pages/homepage.dart';
+import 'package:projectmanager_desktopapp/utils/navbar.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       // title: "ProjectManager",
-      home: CreateProjectPage(),
+      home: Navbar(),
     );
   }
 }
